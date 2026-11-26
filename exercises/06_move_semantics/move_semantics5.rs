@@ -9,14 +9,14 @@ fn get_char(data: String) -> char {
 }
 
 // Doit prendre la possession
-fn string_uppercase(mut data: &String) {
+fn string_uppercase(mut data: String) {
    data = data.to_uppercase();
 
    println!("{data}");
 }
 
 fn main() {
-   let data = "Rust est génial!".to_string();
+   let data: String = "Rust est génial!".to_string();
 
    get_char(&data);
 

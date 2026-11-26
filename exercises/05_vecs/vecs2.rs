@@ -2,8 +2,7 @@ fn vec_loop(input: &[i32]) -> Vec<i32> {
     let mut output = Vec::new();
 
     for element in input {
-        // TODO : Multiplie chaque élément du slice `input` par 2 et ajoute-le (push)
-        // au vecteur `output`.
+        output.push(element*2);
     }
 
     output
@@ -21,12 +20,7 @@ fn vec_map(input: &[i32]) -> Vec<i32> {
     // par 2, mais en utilisant le mapping d'itérateur au lieu d'ajouter 
     // manuellement dans un vecteur vide.
     // Voir l'exemple dans la fonction `vec_map_example` ci-dessus.
-    input
-        .iter()
-        .map(|element| {
-            // ???
-        })
-        .collect()
+    input.iter().map(|element| { element*2}).collect()
 }
 
 fn main() {

@@ -17,7 +17,8 @@ fn main() {
    // Essaie une lettre, essaie un chiffre (entre guillemets simples), essaie un caractère spécial, essaie un caractère
    // d'une langue différente de la tienne, essaie un emoji 😉
    // let your_character = '';
-
+   let your_character = 'a';
+   
    if your_character.is_alphabetic() {
        println!("Alphabétique !");
    } else if your_character.is_numeric() {
