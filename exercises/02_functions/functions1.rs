@@ -3,3 +3,6 @@
 fn main() {
     call_me(); // Ne change pas cette ligne
 }
+fn call_me() {
+    
+}

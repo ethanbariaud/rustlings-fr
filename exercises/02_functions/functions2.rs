@@ -1,5 +1,5 @@
 // TODO: Ajoute le type manquant de l'argument `num` après les deux-points `:`.
-fn call_me(num:) {
+fn call_me(num: i32) {
     for i in 0..num {
         println!("Dring ! Appel numéro {}", i + 1);
     }

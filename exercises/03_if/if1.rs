@@ -1,9 +1,9 @@
 fn bigger(a: i32, b: i32) -> i32 {
-   // TODO: Complète cette fonction pour retourner le plus grand nombre !
-   // Si les deux nombres sont égaux, retourne l'un des deux.
-   // N'utilise pas :
-   // - un autre appel de fonction
-   // - des variables supplémentaires
+    if a > b {
+        a
+    }   else {
+        b
+    }
 }
 
 fn main() {

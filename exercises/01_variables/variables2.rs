@@ -1,6 +1,6 @@
 fn main() {
     // TODO: Change la ligne ci-dessous pour corriger l'erreur du compilateur.
-    let x;
+    let x: i32 = 10;
 
     if x == 10 {
         println!("x vaut dix !");
