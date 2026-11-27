@@ -4,7 +4,7 @@
 // supprimer des références (le caractère `&`).
 
 // Ne doit pas prendre la possession
-fn get_char(data: String) -> char {
+fn get_char(data: &String) -> char {
    data.chars().last().unwrap()
 }
 
